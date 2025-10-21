@@ -32,7 +32,7 @@ public class DbConnection {
 	public Connection getDbConn() {
 		try {
 			Context ctx = new InitialContext();
-			DataSource ds = (DataSource) ctx.lookup("java:comp/env/jdbc/myoracle");
+			DataSource ds = (DataSource) ctx.lookup("java:comp/env/jdbc/mdi");
 			System.out.println("DataSource: " + ds); // null이면 JNDI 실패
 			Connection con = ds.getConnection();
 			System.out.println("Connection: " + con); // null이면 DB 연결 실패
