@@ -1,0 +1,49 @@
+# 운영체제 및 에디터 관련
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# 빌드 결과물 및 출력 디렉터리
+bin/
+out/
+target/
+
+# 클래스 및 배포 파일
+*.class
+*.war
+*.ear
+
+# 일반적인 jar 파일은 무시하지만 WEB-INF/lib 안의 jar는 포함
+*.jar
+!src/main/webapp/WEB-INF/lib/*.jar
+
+# 로그 및 캐시 파일
+logs/
+*.log
+*.tmp
+*.cache
+*.swp
+*.bak
+*.pid
+*.gz
+
+# 데이터베이스 파일
+*.db
+*.h2.db
+*.sqlite
+
+# 테스트 및 커버리지 결과물
+/test-output/
+/coverage/
+
+# IDE 및 개발 도구 설정 파일 제외
+.classpath
+.project
+.settings/
+.factorypath
+HELP.md
+
+# 기타: 루트에 있는 파일/폴더 제외
+/.vscode/
+/.idea/
+/metadata/
